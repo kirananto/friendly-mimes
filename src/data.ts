@@ -725,4 +725,5 @@ application/x-zip-compressed,Compressed Archive (zip),.zip
 application/vnd.ms-outlook,Outlook mail message,.msg
 application/x-iwork-pages-sffpages,Apple Pages,.pages
 application/x-iwork-keynote-sffkey,Apple Keynote,.key
-application/x-iwork-numbers-sffnumbers,Apple Numbers,.numbers`;
+application/x-iwork-numbers-sffnumbers,Apple Numbers,.numbers
+application/x-ms-shortcut,Windows Shortcut,.lnk`;
